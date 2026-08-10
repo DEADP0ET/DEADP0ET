@@ -34,7 +34,7 @@
 
 <div align="left">
 <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/bd09641b-9c23-4fc9-8870-c1d3076ef005" />
-<img width="300" height="280" alt="image" src="https://github.com/user-attachments/assets/3d9127f9-3402-49a3-806c-6c8e923049f5" />
+<img width="100" height="200" alt="image" src="https://github.com/user-attachments/assets/3d9127f9-3402-49a3-806c-6c8e923049f5" />
+<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/ba2d4050-5f93-4388-b331-1f5dd6a009c6" />
 
 <img src="https://komarev.com/ghpvc/?username=DEADP0ET&label=MySillies&color=ff0095&style=flat" />
-</a>
