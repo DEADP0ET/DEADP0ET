@@ -4,7 +4,7 @@
 ୨ৎ <br> **Azira** , Shigeo , Sou <br> 20 , dni -15 , chaotic ENFP-T
 ⋆˚꩜｡
 [Sign my atabook! :3](https://az1ra.atabook.org) <br>
-*Current fixations ; JJK , DHMIS , Forsaken , SPN , PHM , MCU , MP100 , GI*
+*Current fixations ; JJK , DHMIS , Forsaken , SPN , PHM , MCU , MP100 , GI , Outlast*
 
 <div align="center">
   
