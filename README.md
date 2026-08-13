@@ -40,4 +40,5 @@
    pt’s Dean Winchester [@ponytown-nominations](https://github.com/ponytown-nominations) , [@pt-medals](https://github.com/pt-medals) , [@ponychievements](https://github.com/ponychievements) <br>
    pt’s Yuji Itadori [@pt-of-awesomeness](https://github.com/pt-of-awesomeness) , [@pt-fashion](https://github.com/pt-fashion) , [@pt-hall-of-media](https://github.com/pt-hall-of-media) <br>
    Gojo Satoru’s biggest fan LOLL [@fans-town](https://github.com/fans-town) ||  pt’s 007n7 [@pt-nominations](https://github.com/pt-nominations) <br>
-   Castiel’s yume :3 [@pt-medals2](https://github.com/pt-medals2) <br> 
+   Castiel’s yume :3 [@pt-medals2](https://github.com/pt-medals2) , [@pt-loveforfictional](https://github.com/pt-loveforfictional) <br> 
+   Aizawa’s yume :> [@ponytownyumeshippers](https://github.com/ponytownyumeshippers)
